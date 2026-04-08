@@ -1,0 +1,35 @@
+[
+  {
+    "market": "spot",
+    "symbol": "BTCUSDT",
+    "side": "buy",
+    "entry": 68000,
+    "stop": 66000,
+    "confidence": 0.8
+  },
+  {
+    "market": "futures",
+    "symbol": "ETHUSDT",
+    "side": "sell",
+    "entry": 3400,
+    "stop": 3500,
+    "confidence": 0.7,
+    "leverage": 2
+  },
+  {
+    "market": "options",
+    "symbol": "BTC-30JUN26-70000-C",
+    "side": "buy",
+    "entry": 1800,
+    "stop": 1200,
+    "confidence": 0.6
+  },
+  {
+    "market": "polymarket",
+    "symbol": "election-outcome-x",
+    "side": "buy",
+    "entry": 0.44,
+    "stop": 0.33,
+    "confidence": 0.65
+  }
+]
